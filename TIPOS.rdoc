@@ -1,0 +1,15 @@
+((*((*((*((*((*((*((*((*((*((*((*((*INTEIROS*))*))*))*))*))*))*))*))*))*))*))*))
+>>> type(1)
+<type 'int'>
+
+###FLUTUANTE
+>>> type(3.14159265359)
+<type 'float'>
+
+###BOOLEANOS
+>>> type(True)
+<type 'bool'>
+
+###STRING
+>>> type('3.14159265359')
+<type 'str'>
